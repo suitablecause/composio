@@ -11,6 +11,8 @@ dependencies = [
     "composio",
     "openai-agents",
     "composio-openai-agents",
+    "fastapi",
+    "uvicorn"
 ]
 
 [project.optional-dependencies]
